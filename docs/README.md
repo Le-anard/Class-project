@@ -1,4 +1,4 @@
-# class_project
+# Blinky lights
 
 ## Dev Containers
 This repository offers Dev Containers supports for:
